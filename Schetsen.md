@@ -20,3 +20,9 @@ Op deze manier creeër ik voor mijzelf namelijk een duidelijk overzicht van onde
 
 <img width="532" alt="Screenshot 2024-01-10 at 11 15 54" src="https://github.com/xxdaniquee/the-startup-responsive-interactieve-website/assets/128936068/ea864b4e-f8ab-41bf-93c3-8e50e3f69983">
 
+## Breakpoint
+Dept heeft aangegeven dat het design van de pagina op een tablet scherm voor ons is om te doen. Ik heb ervoor gekozen om hiervoor het design van de desktop versie aan te houden. Ik kan namelijk wel een heel ander design gaan maken, maar met de indeling van deze pagina vind ik dat niet slim om te doen. Ik ga dus dit design aanpassen naar het formaat van een tablet.<br>
+Ik ga werken met deze formaten:
+* Mobiel: 320px - 799px
+* Tablet: 800px - 1023px (min-width: 50rem)
+* Desktop: 1024px - 1440px (min-width: 64rem)

@@ -1,3 +1,5 @@
+Hier laat ik zien wat ik het veranderd door tips uit issues of portflow.
+
 # thead
 > [Issue](https://github.com/xxdaniquee/the-startup-responsive-interactieve-website/issues/1) <br>
 > [thead - mdn](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/thead)

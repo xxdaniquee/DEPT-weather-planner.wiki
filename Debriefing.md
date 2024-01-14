@@ -39,3 +39,9 @@ De eindgebruikers zijn personen die interesse hebben in buitenactiviteiten en da
 
 ## Relatie met andere projecten
 Deze single page website staat niet in relatie met andere projecten.
+
+
+# Feedback
+Ik heb Leon gevraagd om feedback te geven op mijn debriefing. <br>
+'Ik heb de doorbriefing doorgenomen en het maakt de opdracht duidelijk 👍'
+

@@ -30,7 +30,8 @@ V2
 
 # box-sizing
 > Portflow feedback <br>
-> [Box-sizing - mdn](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing)
+> [Box-sizing - mdn](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) <br>
+
 Een `<input type="text">` paste niet goed op de pagina. <br>
 Ik was al aan het proberen om het passend te krijgen, maar <br>
 Gebruikte daarvoor width en margin. Na de tip en aanpassing, <br>
@@ -51,3 +52,25 @@ V2
 # Media query
 > Portflow feedback <br>
 > [Media query - css tricks](https://css-tricks.com/a-complete-guide-to-css-media-queries/)
+
+Ik had mijn media query met 'screen and ...'. Bij de eerste keer <br>
+dat ik gebruikt maakte van media queries had ik die informatie <br>
+gevonden en ik had toen tot en met deze tip eigenlijk niet in de <br>
+gaten en verder ook niet uitgezocht wat voor media types je daar <br>
+nog meer kan gebruiken. Na deze tip heb ik dus wel ingelezen naar <br>
+die andere types en vanaf nu ga ik daar dus ook beter op letten.
+
+V1
+```
+@media screen and (min-width: 50em) { }
+
+@media screen and (min-width: 63em) { }
+
+```
+
+V2
+```
+@media all and (min-width: 50em) { }
+
+@media all and (min-width: 63em) { }
+```

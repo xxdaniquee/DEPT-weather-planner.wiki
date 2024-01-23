@@ -1,5 +1,7 @@
 Welcome to the the-startup-responsive-interactieve-website wiki!
 
+[Site link](https://xxdaniquee.github.io/the-startup-responsive-interactieve-website/)
+
 # Development lifecycle
 Om tot een eindproduct te komen, heb ik gebruik gemaakt van de <br>
 Development LifeCycle. Per stap is daar meer over te lezen:

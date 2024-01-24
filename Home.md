@@ -12,9 +12,9 @@ Development LifeCycle. Per stap is daar meer over te lezen:
 4. 👩🏼‍💻 [Integreren](https://github.com/xxdaniquee/DEPT-weather-planner/wiki/4.-Integreren)
 5. 👷🏼‍♀️ [Testen](https://github.com/xxdaniquee/DEPT-weather-planner/wiki/5.-Testen)
 
-<br><br>
-Andere wiki's:
-* 📝 [Debriefing](https://github.com/xxdaniquee/the-startup-responsive-interactieve-website/wiki/Debriefing)
-* [Grid + schetsen](https://github.com/xxdaniquee/the-startup-responsive-interactieve-website/wiki/Schetsen)
-* [Wireflow + breakdown](https://github.com/xxdaniquee/the-startup-responsive-interactieve-website/wiki/Wireflow---breakdown)
-* ⚠️ [Issues & feedback](https://github.com/xxdaniquee/the-startup-responsive-interactieve-website/wiki/Issues---Feedback)
+# Handige linkjes
+* ⌨️ [Code](https://github.com/xxdaniquee/DEPT-weather-planner)
+* 📝 [Debriefing](https://github.com/xxdaniquee/DEPT-weather-planner/wiki/Debriefing)
+* ⚠️ [Issues ](https://github.com/xxdaniquee/DEPT-weather-planner/issues)
+* 💡 [Issues & feedback - oplossing](https://github.com/xxdaniquee/DEPT-weather-planner/wiki/Issues---Feedback)
+* 🌐 [Website link](https://xxdaniquee.github.io/DEPT-weather-planner/)

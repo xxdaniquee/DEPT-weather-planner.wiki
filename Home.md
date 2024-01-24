@@ -1,6 +1,5 @@
 ✨ Welcome to DEPT &#174; Weather Planner wiki van Danique! ✨
 
-Via deze link kan je de site zien: [Site link](https://xxdaniquee.github.io/DEPT-weather-planner/)
 
 # Development lifecycle
 Om tot een eindproduct te komen, heb ik gebruik gemaakt van de <br>
